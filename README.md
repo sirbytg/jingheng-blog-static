@@ -31,7 +31,7 @@ python -m http.server 8000
 - `id`：文章唯一编号
 - `title`：标题
 - `summary`：摘要（列表页显示）
-- `content`：正文（支持 `\n` 换行）
+- `content`：正文（支持 Markdown + `\n` 换行；图片/视频/文件放 `assets/` 后引用，详见博客内容维护教程.md）
 - `cover_url`：封面图 URL，留空显示占位符
 - `tags`：标签，逗号分隔
 - `published_at`：发布时间
