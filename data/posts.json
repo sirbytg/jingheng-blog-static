@@ -1,1 +1,24 @@
-[{"id":1,"title":"尺码推荐","summary":"","content":"【尺码推荐】\n120码：适合身高113-123cm，体重20-24kg\n130码：适合身高123-133cm，体重24-29kg\n140码：适合身高133-143cm，体重29-35kg\n150码：适合身高143-153cm，体重35-41kg\n160码：适合身高153-160cm，体重41-49kg\n170码：适合身高165-170cm，体重58-65kg\n175码：适合身高170-175cm，体重65-70kg","cover_url":null,"tags":"","published_at":"2026-12-01T22:13:40.426+08:00","created_at":"2026-12-01T22:13:40.243309+08:00","owner_name":"景珩"}]
+[
+  {
+    "id": 2,
+    "title": "内容格式演示（可删除）",
+    "summary": "展示 Markdown 正文、图片、视频、文件、代码块等格式，看懂后删掉这篇即可",
+    "content": "# 这是一级标题\n\n正文支持 **粗体**、*斜体*、[链接](https://www.workbuddy.cn)，还有行内代码 `code`。\n\n## 图片\n\n下面图片来自网络占位服务，换成 `assets/你的图片.jpg` 就能显示本地图片：\n\n![示例图片](https://picsum.photos/seed/blog/640/360)\n\n## 视频\n\n把视频放进 `assets/` 后，这样引用（本条是演示，文件不存在所以不显示）：\n\n`![视频](assets/demo.mp4)`\n\n## 文件下载\n\n[示例 PDF 文件](https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf)\n\n## 列表和引用\n\n- 第一条\n- 第二条\n- 第三条\n\n> 这是一段引用文字\n\n## 代码块\n\n```js\nfunction hello() {\n  console.log(\"Hello World\")\n}\n```\n\n---\n\n看懂格式后，把这篇文章从 `posts.json` 里删掉就行。",
+    "cover_url": null,
+    "tags": "演示",
+    "published_at": "2026-12-02T10:14:00.000+08:00",
+    "created_at": "2026-12-02T10:14:00.000+08:00",
+    "owner_name": "景珩"
+  },
+  {
+    "id": 1,
+    "title": "尺码推荐",
+    "summary": "",
+    "content": "【尺码推荐】\n120码：适合身高113-123cm，体重20-24kg\n130码：适合身高123-133cm，体重24-29kg\n140码：适合身高133-143cm，体重29-35kg\n150码：适合身高143-153cm，体重35-41kg\n160码：适合身高153-160cm，体重41-49kg\n170码：适合身高165-170cm，体重58-65kg\n175码：适合身高170-175cm，体重65-70kg",
+    "cover_url": null,
+    "tags": "",
+    "published_at": "2026-12-01T22:13:40.426+08:00",
+    "created_at": "2026-12-01T22:13:40.243309+08:00",
+    "owner_name": "景珩"
+  }
+]
