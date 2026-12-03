@@ -603,31 +603,6 @@ button { font-family: inherit; cursor: pointer; }
 }
 .markdown-body .md-file:hover { border-color: var(--accent); background: rgba(0,0,0,.02); }
 
-.manage { max-width: 760px; margin: 0 auto; }
-.manage h1 { font-size: 26px; margin: 0 0 8px; }
-.manage-note { color: var(--ink-faint); font-size: 13px; margin: 0 0 24px; }
-.manage-form {
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 24px; margin-bottom: 20px;
-}
-.batch-bar {
-  display: flex; align-items: center; gap: 14px; padding: 10px 16px; margin-bottom: 14px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-}
-.select-all { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--ink-soft); cursor: pointer; }
-.select-all input, .manage-check { width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent); }
-.batch-hint { font-size: 13px; color: var(--ink-faint); }
-.manage-list {
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
-}
-.manage-item {
-  display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--line);
-}
-.manage-item:last-child { border-bottom: none; }
-.manage-main { flex: 1; min-width: 0; }
-.manage-main a { font-weight: 600; }
-.manage-main a:hover { color: var(--accent); }
-
 @media (max-width: 720px) {
   .markdown-body { font-size: 15px; }
   .markdown-body .md-h1 { font-size: 24px; }
